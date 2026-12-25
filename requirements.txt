@@ -1,0 +1,4 @@
+tif1
+pandas
+boto
+python-dotenv
