@@ -1,4 +1,5 @@
 tif1
 pandas
-boto
+boto3[crt]
 python-dotenv
+truststore

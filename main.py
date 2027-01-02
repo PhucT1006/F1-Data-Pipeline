@@ -1,4 +1,8 @@
 import argparse
+import truststore
+
+truststore.inject_into_ssl()
+
 from src.extraction import get_data
 # CLI for the user to input the year and race
 parser = argparse.ArgumentParser()
